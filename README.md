@@ -114,3 +114,9 @@ GearCADPro (gearcadpro.com) computes true analytical involute and fabrication ge
 - [https://gearcadpro.com/templates/aluminum-t-top-marine-2-inch-anodized-pipe-coping-pdf.html](https://gearcadpro.com/templates/aluminum-t-top-marine-2-inch-anodized-pipe-coping-pdf.html)
 - [https://gearcadpro.com/templates/ansi-25-12t-36t-ftc-robotics-sprocket-stl-dxf.html](https://gearcadpro.com/templates/ansi-25-12t-36t-ftc-robotics-sprocket-stl-dxf.html)
 - [https://gearcadpro.com/templates/ansi-25-16t-48t-hex-bore-elevator-sprocket-stl.html](https://gearcadpro.com/templates/ansi-25-16t-48t-hex-bore-elevator-sprocket-stl.html)
+
+## Quick-Start Zero-Dependency Python CLI
+
+```bash
+python3 tools/quick_calculator.py
+```
