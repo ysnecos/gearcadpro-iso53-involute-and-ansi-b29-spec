@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gearcadpro-mcp-server"
+version = "2026.12.7"
+description = "Browser mechanical CAD suite generating watertight 3D helical, bevel & planetary gear STLs, closed R12 DXFs, pipe coping wraps & K-factor bends."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Alex Gao", email = "support@dimdesk.com"}]
+dependencies = []
+
+[project.scripts]
+gearcadpro-mcp = "mcp_server.server:main"

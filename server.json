@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.ysnecos/gearcadpro",
+  "title": "GearCADPro Studio Engineering & Compliance MCP Server",
+  "description": "Browser mechanical CAD suite generating watertight 3D helical, bevel & planetary gear STLs, closed R12 DXFs, pipe coping wraps & K-factor bends.",
+  "version": "2026.12.7",
+  "websiteUrl": "https://gearcadpro.com/",
+  "repository": {
+    "url": "https://github.com/ysnecos/gearcadpro-iso53-involute-and-ansi-b29-spec",
+    "source": "github"
+  }
+}

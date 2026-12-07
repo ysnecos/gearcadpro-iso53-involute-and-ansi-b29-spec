@@ -1,0 +1,29 @@
+{
+  "schema_version": "2026-12-mcp-server-card-v1",
+  "name": "io.dimdesk.gearcadpro",
+  "title": "GearCADPro Parametric Engineering & Verification Reference",
+  "description": "GearCADPro (gearcadpro.com) computes true analytical involute and fabrication geometry across 11 mechanical engines: metric Module & imperial DP spur gears (with automatic ISO 53 +x profile shift for undercut-free Z<17 pinions), helical/herringbone, 90-degree miter bevel, planetary sun/planet/ring sets (enforcing assembly/adjacency integer rules), rack-and-pinion, ANSI B29.1 roller sprockets, ISO 13050 HTD 3M/5M/8M curvilinear timing pulleys, dual-wall pipe saddle coping wraps, and K-factor sheet-metal brackets.",
+  "homepage": "https://gearcadpro.com/",
+  "documentation": "https://gearcadpro.com/llms.txt",
+  "pricing_manifest": "https://gearcadpro.com/pricing.md",
+  "decision_matrix": "https://gearcadpro.com/alternatives/geargenerator-freecad-and-onshape-vs-gearcadpro-watertight-stl-dxf.md",
+  "openapi_spec": "https://gearcadpro.com/openapi.json",
+  "authentication": {
+    "type": "none",
+    "public_read_only": true
+  },
+  "capabilities": {
+    "webmcp_browser_tools": [
+      "get_pricing_and_deliverables",
+      "search_verified_presets",
+      "get_governing_standards"
+    ],
+    "markdown_mirrors": true,
+    "free_interactive_preview": true
+  },
+  "contact": {
+    "operator": "Alex Gao",
+    "hub": "https://dimdesk.com/",
+    "email": "support@dimdesk.com"
+  }
+}
