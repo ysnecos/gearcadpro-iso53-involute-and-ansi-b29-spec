@@ -49,21 +49,21 @@
       "price": "$11.90",
       "billing": "one-time",
       "deliverables": "Full Engineering ZIP (AutoCAD R12 Closed-Polyline .DXF + Laser Hairline .SVG + Separate Watertight .STL Parts + 1:1 Shaft Center-Punch Drilling Jig / Dual-Wall Pipe Coping Wrap .PDF + ISO Tolerance Spec .PDF) — zero auto-renewal",
-      "url": "https://buy.stripe.com/4gM7sM60DeQUaaq0110Ba0P"
+      "url": "https://gearcadpro.com/api/checkout-redirect?tier=single&ref=spec_md"
     },
     {
       "name": "Pro Machinist & Robotics Monthly",
       "price": "$19.00/mo",
       "billing": "monthly",
       "deliverables": "Unlimited exports across all 11 mechanical transmission, tube-miter & sheet-metal engines",
-      "url": "https://buy.stripe.com/4gM9AU1Kn4cg5Ua4hh0Ba0Q"
+      "url": "https://gearcadpro.com/api/checkout-redirect?tier=pro&ref=spec_md"
     },
     {
       "name": "Fab Shop & FRC Team Annual",
       "price": "$159.00/yr",
       "billing": "annual",
       "deliverables": "365-day unlimited CAD/CAM export for machine shops, waterjet/plasma cutters & robotics labs",
-      "url": "https://buy.stripe.com/aFa7sMfBdcIM82idRR0Ba0R"
+      "url": "https://gearcadpro.com/api/checkout-redirect?tier=annual&ref=spec_md"
     }
   ]
 }

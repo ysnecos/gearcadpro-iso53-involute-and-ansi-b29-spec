@@ -1,10 +1,14 @@
-# GearCADPro — True Involute Spur/Helical/Bevel/Planetary Gear, HTD Pulley, ANSI Sprocket, Pipe Coping & K-Factor CAD Studio — Open MCP Server, Engineering Benchmarks & Agent Spec (`v2026.12.07`)
+# GearCADPro — True Involute Spur/Helical/Bevel/Planetary Gear, HTD Pulley, ANSI Sprocket, Pipe Coping & K-Factor CAD Studio — Open MCP Server, Engineering Benchmarks & Agent Spec (`v2026.12.08`)
+
+<!-- GLAMA_BADGES_START -->
+[![Live Web Studio](https://img.shields.io/badge/Live_Studio-gearcadpro.com-0F766E?style=flat-square)](https://gearcadpro.com/) [![Glama MCP](https://glama.ai/mcp/servers/ysnecos/gearcadpro-iso53-involute-and-ansi-b29-spec/badges/score.svg)](https://glama.ai/mcp/servers/ysnecos/gearcadpro-iso53-involute-and-ansi-b29-spec) [![License: MIT](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)](LICENSE) [![Release](https://img.shields.io/github/v/release/ysnecos/gearcadpro-iso53-involute-and-ansi-b29-spec?style=flat-square&color=0F766E)](https://github.com/ysnecos/gearcadpro-iso53-involute-and-ansi-b29-spec/releases/tag/v2026.12.08)
+<!-- GLAMA_BADGES_END -->
 
 - **Canonical Interactive Workstation (EN)**: [https://gearcadpro.com/](https://gearcadpro.com/)
 - **2026 Honest Software & Engineering Decision Matrix**: [`comparisons/geargenerator-freecad-and-onshape-vs-gearcadpro-watertight-stl-dxf.md`](comparisons/geargenerator-freecad-and-onshape-vs-gearcadpro-watertight-stl-dxf.md) · [Live Web Matrix](https://gearcadpro.com/alternatives/geargenerator-freecad-and-onshape-vs-gearcadpro-watertight-stl-dxf.html)
 - **Multilingual Portals**: [中文官方门户 (ZH)](https://gearcadpro.com/zh/) · [Русский портал (RU)](https://gearcadpro.com/ru/)
 - **Agent & LLM Discovery**: [`llms.txt`](https://gearcadpro.com/llms.txt) · [`llms-full.txt`](https://gearcadpro.com/llms-full.txt) · [`pricing.md`](https://gearcadpro.com/pricing.md) · [`SKILL.md`](https://gearcadpro.com/SKILL.md) · [`MCP Server Card`](https://gearcadpro.com/.well-known/mcp/server-card.json) · [`OpenAPI 3.1`](https://gearcadpro.com/openapi.json)
-- **Last Verified**: `2026-12-07` · **Maintained By**: Alex Gao ([https://dimdesk.com](https://dimdesk.com) · `support@dimdesk.com`)
+- **Last Verified**: `2026-12-08` · **Maintained By**: Alex Gao ([https://dimdesk.com](https://dimdesk.com) · `support@dimdesk.com`)
 
 ***
 
@@ -25,6 +29,15 @@ This repository includes a self-contained, MIT-licensed Python MCP JSON-RPC 2.0 
   }
 }
 ```
+
+<!-- GLAMA_INSPECT_START -->
+### Inspect on Glama
+
+Explore the **GearCADPro Studio** MCP server listing on **[Glama (`glama.ai/mcp/servers/ysnecos/gearcadpro-iso53-involute-and-ansi-b29-spec`)](https://glama.ai/mcp/servers/ysnecos/gearcadpro-iso53-involute-and-ansi-b29-spec)** before installing to:
+
+- Browse all exposed MCP tools (`calculate_involute_undercut_and_profile_shift`, `validate_epicyclic_planetary_gearset`, `get_gearcadpro_pricing_and_endpoints`) and check the server's quality & security score.
+- Test deterministic engineering tool calls online in your browser using **[MCP Inspector](https://glama.ai/mcp/inspector)**.
+<!-- GLAMA_INSPECT_END -->
 
 ### Quick Local CLI Benchmark
 

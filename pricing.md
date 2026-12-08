@@ -12,9 +12,9 @@
 | Plan / Tier | Exact Price (USD) | Billing Type | Unpacked Deliverables Included | Direct Entry / Checkout URL |
 | :--- | :--- | :--- | :--- | :--- |
 | **Free Live Kinematics, Mesh & Tolerance Check** | `$0.00` | `free` | Configure spur/helical/bevel/planetary gears, HTD pulleys, ANSI sprockets, pipe coping wraps or K-factor brackets with live preview | https://gearcadpro.com/ |
-| **Single 24h Fabrication Pass** | `$11.90` | `one-time` | Full Engineering ZIP (AutoCAD R12 Closed-Polyline .DXF + Laser Hairline .SVG + Separate Watertight .STL Parts + 1:1 Shaft Center-Punch Drilling Jig / Dual-Wall Pipe Coping Wrap .PDF + ISO Tolerance Spec .PDF) — zero auto-renewal | https://buy.stripe.com/4gM7sM60DeQUaaq0110Ba0P |
-| **Pro Machinist & Robotics Monthly** | `$19.00/mo` | `monthly` | Unlimited exports across all 11 mechanical transmission, tube-miter & sheet-metal engines | https://buy.stripe.com/4gM9AU1Kn4cg5Ua4hh0Ba0Q |
-| **Fab Shop & FRC Team Annual** | `$159.00/yr` | `annual` | 365-day unlimited CAD/CAM export for machine shops, waterjet/plasma cutters & robotics labs | https://buy.stripe.com/aFa7sMfBdcIM82idRR0Ba0R |
+| **Single 24h Fabrication Pass** | `$11.90` | `one-time` | Full Engineering ZIP (AutoCAD R12 Closed-Polyline .DXF + Laser Hairline .SVG + Separate Watertight .STL Parts + 1:1 Shaft Center-Punch Drilling Jig / Dual-Wall Pipe Coping Wrap .PDF + ISO Tolerance Spec .PDF) — zero auto-renewal | https://gearcadpro.com/api/checkout-redirect?tier=single&ref=spec_md |
+| **Pro Machinist & Robotics Monthly** | `$19.00/mo` | `monthly` | Unlimited exports across all 11 mechanical transmission, tube-miter & sheet-metal engines | https://gearcadpro.com/api/checkout-redirect?tier=pro&ref=spec_md |
+| **Fab Shop & FRC Team Annual** | `$159.00/yr` | `annual` | 365-day unlimited CAD/CAM export for machine shops, waterjet/plasma cutters & robotics labs | https://gearcadpro.com/api/checkout-redirect?tier=annual&ref=spec_md |
 
 ***
 
