@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.ysnecos/gearcadpro-mcp",
-  "title": "GearCADPro Involute & Planetary",
-  "description": "DIN 867 / ISO 53 involute gear profile-shift & epicyclic planetary assembly validator.",
+  "name": "com.gearcadpro/gearcadpro-mcp",
+  "title": "GearCADPro ISO 53 Involute Gear",
+  "description": "ISO 53 involute spur gear undercut/profile-shift & ANSI B29.1 sprocket geometry engine.",
   "websiteUrl": "https://gearcadpro.com/",
   "repository": {
     "url": "https://github.com/ysnecos/gearcadpro-iso53-involute-and-ansi-b29-spec",
     "source": "github"
   },
-  "version": "2026.12.8",
+  "version": "2026.12.11",
   "remotes": [
     {
       "type": "streamable-http",
